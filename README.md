@@ -7,13 +7,13 @@
 | [지피티](sheets/gpt/) | [제미나이](sheets/gemini/) |
 | :---: | :---: |
 | [![지피티 시트 미리보기](sheets/gpt/preview.png)](sheets/gpt/sheet.png) | [![제미나이 시트 미리보기](sheets/gemini/preview.png)](sheets/gemini/sheet.png) |
-| [전신](sheets/gpt/full-body.png) · [삼면도](sheets/gpt/turnaround.png) | [전신](sheets/gemini/full-body.png) · [삼면도](sheets/gemini/turnaround.png) |
+| [전신](sheets/gpt/full-body.png) · [삼면도](sheets/gpt/turnaround.png) · [샘플](sheets/gpt/05-samples/) | [전신](sheets/gemini/full-body.png) · [삼면도](sheets/gemini/turnaround.png) · [샘플](sheets/gemini/05-samples/) |
 | **[그록](sheets/grok/)** | **[딥시크](sheets/deepseek/)** |
 | [![그록 시트 미리보기](sheets/grok/preview.png)](sheets/grok/sheet.png) | [![딥시크 시트 미리보기](sheets/deepseek/preview.png)](sheets/deepseek/sheet.png) |
-| [전신](sheets/grok/full-body.png) · [삼면도](sheets/grok/turnaround.png) | [전신](sheets/deepseek/full-body.png) · [삼면도](sheets/deepseek/turnaround.png) |
+| [전신](sheets/grok/full-body.png) · [삼면도](sheets/grok/turnaround.png) · [샘플](sheets/grok/05-samples/) | [전신](sheets/deepseek/full-body.png) · [삼면도](sheets/deepseek/turnaround.png) · [샘플](sheets/deepseek/05-samples/) |
 | **[클로드](sheets/claude/)** | |
 | [![클로드 시트 미리보기](sheets/claude/preview.png)](sheets/claude/sheet.png) | |
-| [전신](sheets/claude/full-body.png) · [삼면도](sheets/claude/turnaround.png) | |
+| [전신](sheets/claude/full-body.png) · [삼면도](sheets/claude/turnaround.png) · [샘플](sheets/claude/05-samples/) | |
 
 ## 캐릭터 프롬프트
 
