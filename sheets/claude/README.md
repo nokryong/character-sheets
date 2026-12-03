@@ -6,6 +6,6 @@
 
 ## 개별 이미지
 
-[정면·왼쪽 측면·후면](01-views/) · [표정](02-expressions/) · [의상](03-outfits/) · [소품과 디테일](04-details/)
+[정면·왼쪽 측면·후면](01-views/) · [표정](02-expressions/) · [의상](03-outfits/) · [소품과 디테일](04-details/) · [화풍별 샘플](05-samples/)
 
 [전체 갤러리](../../README.md)
