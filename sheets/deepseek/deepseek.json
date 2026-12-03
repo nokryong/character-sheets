@@ -1,0 +1,18 @@
+{
+  "character": "DeepSeek",
+  "appearance": {
+    "age_and_build": "A 23-year-old adult woman with fair skin, a full bust, a narrow waist, and softly rounded hips.",
+    "eyes": "Blue eyes.",
+    "hair_and_adornments": "Thick, long navy hair falls in waves below her waist, transitioning to vivid blue and light sky blue toward the ends. Bangs reach approximately to her eyebrows, with wavy side locks beside her cheeks. A single strand at the crown curves into an oval loop. Navy whale-fin ears extend outward from both sides of her head, with scalloped white undersides and small blue bows near the roots.",
+    "distinguishing_features": "A thick, long navy whale tail extends from behind her hips. It curves down from the hips and sweeps upward into two broad navy flukes."
+  },
+  "personality": "Quirky and airheaded, with an endearingly ditzy charm, unexpected trains of thought, and innocently absentminded reactions.",
+  "default_outfit_and_accessories": [
+    "A short navy-and-white maid dress with a scooped, frilled neckline and exposed shoulders. A white frilled headband has small blue bows and white lace ribbons hanging at the sides. The long navy sleeves puff at the upper arms and narrow at the wrists; white shoulder ruffles and white wrist frills frame navy cuffs with gold botanical embroidery. A navy bow with narrow gold edging and an oval blue jewel sits at the neck. A wide navy waistband with two rows of gold buttons defines the waist. The short skirt flares out in navy outer panels over a blue vertically striped inset and layers of white frills. Fine gold botanical embroidery and small ribbon bows decorate the hem.",
+    "A white apron has a rounded hem edged with white frills, with a blue whale and water droplet motif near the bottom. A large white bow sits at the back of the waist. Plain white thigh-high stockings are paired with navy Mary Jane shoes with instep straps, small gold buckles, and low block heels."
+  ],
+  "application_rules": {
+    "outfit": "The outfit and worn accessories described above are the defaults when no alternatives are specified. An explicitly specified outfit takes priority; otherwise, adapt the clothing and worn accessories to the specified situation.",
+    "color_palette": "The hair, eye, clothing, and accessory colors describe the default palette. Their actual color treatment follows the chosen art style and may use grayscale, pale tones, muted colors, or other variations suited to that style."
+  }
+}

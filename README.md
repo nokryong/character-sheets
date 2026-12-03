@@ -14,6 +14,12 @@
 | **[클로드](sheets/claude/)** | |
 | [![클로드 시트 미리보기](sheets/claude/preview.png)](sheets/claude/sheet.png) | |
 
+## 캐릭터 프롬프트
+
+캐릭터별 영어 JSON을 내려받을 수 있습니다.
+
+[지피티](sheets/gpt/gpt.json) · [제미나이](sheets/gemini/gemini.json) · [그록](sheets/grok/grok.json) · [딥시크](sheets/deepseek/deepseek.json) · [클로드](sheets/claude/claude.json)
+
 ## 수록 이미지
 
 블아 화풍의 흰 배경 설정화입니다. 완성 시트는 4,200 × 3,470픽셀이며, 개별 이미지를 원본 픽셀 크기로 배치했습니다.

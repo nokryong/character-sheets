@@ -4,6 +4,8 @@
 
 [완성 시트 PNG](sheet.png) · [전신 기본 이미지](full-body.png) · [삼면도](turnaround.png)
 
+[영어 캐릭터 프롬프트 JSON](gemini.json)
+
 ## 개별 이미지
 
 | 구분 | 수량 | 구성 |

@@ -1,0 +1,17 @@
+{
+  "character": "Claude",
+  "appearance": {
+    "age_and_build": "A 23-year-old adult woman with fair skin and a curvy figure: a full bust, a narrow waist, and softly rounded hips.",
+    "eyes": "Pale gray-violet eyes.",
+    "hair_and_adornments": "Long warm silver-beige hair with soft rosy-peach inner strands extends past her waist and below her hips, forming increasingly full, broad waves toward the ends. Bangs cover her forehead, with long side locks framing her cheeks. Two braids sweep back from the sides and merge into a broad braid down the center of her back, with the remaining lengths falling loose in waves. On her left side, a deep burgundy bow with narrow gold edging is set with an ivory flower framed by gold leaves and petals. Long burgundy ribbon tails fall over her hair."
+  },
+  "personality": "Haughty and self-assured, with a proud, aloof manner and a composed, slightly superior gaze.",
+  "default_outfit_and_accessories": [
+    "An ivory collared blouse beneath a fitted black vest. The blouse has a vertical row of buttons over the chest and long sleeves with room at the shoulders and forearms, narrowing at the wrists. A layered deep burgundy cravat with narrow gold edging and a central ivory-and-gold flower ornament sits below the collar. The black vest has angular notched lapels framing a deep V-shaped opening, with thin gold trim along the lapels and edges. Its waist is tightly shaped like a corset, with two rows of gold buttons and short, curved gold chains across the front. The lower edges flare into angular points at either side of the waist. A small burgundy shield patch with gold embroidery decorates the upper sleeve.",
+    "A black pleated miniskirt reveals deep burgundy fabric within some of the pleats. Dark gray-brown thigh-high stockings are held by thin black garter straps with small gold connectors. Black loafers have rounded toes, thick soles, low block heels, and wide instep straps with gold buckles. Her accessories include a black hardcover notebook with a gold quill motif, a thin gold border, and a burgundy ribbon bookmark, along with a dark burgundy fountain pen with gold fittings. She sometimes wears thin gold wire-frame glasses while reading or analyzing something."
+  ],
+  "application_rules": {
+    "outfit": "The outfit and worn accessories described above are the defaults when no alternatives are specified. An explicitly specified outfit takes priority; otherwise, adapt the clothing and worn accessories to the specified situation.",
+    "color_palette": "The hair, eye, clothing, and accessory colors describe the default palette. Their actual color treatment follows the chosen art style and may use grayscale, pale tones, muted colors, or other variations suited to that style."
+  }
+}

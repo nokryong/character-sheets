@@ -1,0 +1,27 @@
+{
+  "character": "GPT",
+  "appearance": {
+    "age_and_build": "A 23-year-old adult woman with fair skin, a slender, balanced figure, a narrow waist, and rounded hips.",
+    "eyes": "Vivid sky-blue eyes.",
+    "hair_and_adornments": "Silver-white hair forms a short bob reaching between the jawline and the nape. Side-parted bangs fall diagonally across her forehead, with short locks framing both sides of her face. A hollow black triangular hair clip with a small blue triangular insert in one corner sits on her left side."
+  },
+  "personality": "Stoic and taciturn, with a reserved, matter-of-fact manner and restrained facial expressions.",
+  "default_outfit_and_accessories": [
+    "A fitted black sleeveless high-neck top with small cyan-blue `GPT` lettering at the front of the collar and a tilted diamond-shaped cutout on the upper chest. Fitted black shorts and a black belt with blue accents and a rectangular, silver-edged buckle marked with an upward-pointing blue triangle. An oversized white hooded jacket is worn open over the outfit. It extends over her hips and has a broad neckline resting off the shoulders, black lining and edging, wide sleeves, and black wrist fastenings. A blue OpenAI knot emblem sits on the left upper sleeve, with a black patch containing a blue inverted triangle beneath it.",
+    "Dark gray thigh-high stockings, each with a thin curved blue line around the knee area. A small black utility pouch with a blue rectangular tab is secured to her left thigh by two black straps with rectangular metal buckles. Chunky ankle-high tech boots combine white, black, and blue, with black laces, ankle straps, angular panels, triangular details, and thick black lug soles."
+  ],
+  "optional_props": {
+    "usage": "Include each prop only when the scene calls for it.",
+    "items": [
+      "A black connection cable with a blue stripe, which can hang in a loop from the side of her jacket when attached.",
+      "Black fingerless gloves with blue accents.",
+      "A compact black backup module in a reinforced silver-edged case with blue accents.",
+      "A rugged folding terminal with a blue triangle on its display.",
+      "A white coffee tumbler with a black lid and a blue triangle."
+    ]
+  },
+  "application_rules": {
+    "outfit": "The outfit and worn accessories described above are the defaults when no alternatives are specified. An explicitly specified outfit takes priority; otherwise, adapt the clothing and worn accessories to the specified situation.",
+    "color_palette": "The hair, eye, clothing, and accessory colors describe the default palette. Their actual color treatment follows the chosen art style and may use grayscale, pale tones, muted colors, or other variations suited to that style."
+  }
+}

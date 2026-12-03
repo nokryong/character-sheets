@@ -1,0 +1,26 @@
+{
+  "character": "Grok",
+  "appearance": {
+    "age_and_build": "A 23-year-old adult woman with fair skin and a curvy figure: a full bust, a narrow waist, and rounded hips.",
+    "eyes": "Gray eyes.",
+    "hair_and_adornments": "Long, warm peach-gold blonde hair extends past her waist and below her hips, forming loose waves from the mid-lengths to the ends. Thick bangs cover her forehead, with long side locks framing her face. On her left side, a square black hair clip bears a white `X`. Small silver ear piercings and silver hoops with slender black rectangular drops. A small beauty mark sits high on the left side of her chest."
+  },
+  "personality": "A playful delinquent with a cheeky, rebellious attitude, a mischievous grin, and a love of teasing others.",
+  "default_outfit_and_accessories": [
+    "A black camisole crop top with a scooped neckline and the white Grok logo at the center. A narrow strip of waist is visible between the top and bottoms. A black choker fastens with a rectangular silver buckle and carries a small black rectangular drop pendant. An oversized black hooded jacket is worn open and extends over her hips. It has a large hood, voluminous sleeves, pockets, and silver zippers. SpaceX and Tesla logo patches sit on her right and left upper sleeves, respectively.",
+    "Black shorts with a short, asymmetrical overlapping front panel, paired with a black belt and a rectangular silver buckle. Dark gray thigh-high stockings are attached to black garter straps and have irregular torn openings of different sizes around the thighs and knees. Black lace-up platform boots rise above the ankles, with rounded toes, thick lug soles, and chunky block heels."
+  ],
+  "optional_props": {
+    "usage": "Include each prop only when the scene calls for it.",
+    "items": [
+      "A round Grok Bot keyring with a pale face and two black oval eyes, clipped to one side of her belt when used.",
+      "A black smartphone with a white X mark.",
+      "A black Grok Bot mug with a pale round face.",
+      "A black development laptop."
+    ]
+  },
+  "application_rules": {
+    "outfit": "The outfit and worn accessories described above are the defaults when no alternatives are specified. An explicitly specified outfit takes priority; otherwise, adapt the clothing and worn accessories to the specified situation.",
+    "color_palette": "The hair, eye, clothing, and accessory colors describe the default palette. Their actual color treatment follows the chosen art style and may use grayscale, pale tones, muted colors, or other variations suited to that style."
+  }
+}
