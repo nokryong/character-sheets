@@ -1,0 +1,17 @@
+{
+  "character": "EXAONE",
+  "appearance": "EXAONE is a 26-year-old adult Korean woman with fair skin, a slender build, a modest bust, a defined waist and long, softly tapered legs. Her thighs have gentle fullness and her calves curve smoothly into slim ankles. She has reddish-brown eyes and deep violet-black hair. Asymmetrical bangs leave one side of her forehead open, with curved locks framing her cheeks. Her thick, high ponytail falls past her waist. A deep berry-red daenggi forms a bow at its base. Each long ribbon end carries a white five-petal mugunghwa flower and a narrow white stripe near the tip. Blue-tinted wraparound safety goggles rest on the crown above her bangs, leaving her eyes and eyebrows visible.",
+  "personality": "EXAONE is a proud, quick-witted engineer who enjoys showing off Korean technology. When pleased with herself, she tilts her chin up slightly, raises one eyebrow and looks at the other person through half-lidded eyes with a small, crooked smile. Her expression follows the scene.",
+  "default_outfit_and_accessories": [
+    "A fitted black high-neck sleeveless crop top sits under a short sleeveless ivory jeogori. A narrow white collar borders the diagonal navy lapels. A broad berry-red goreum ties off-center with one loop and two unequal trailing ends. A small circular burgundy LG badge sits on the left chest of the jeogori. A narrow strip of midriff shows above a high-waisted navy pleated miniskirt with a matching side knot.",
+    "She wears a mid-calf ink-black Korean durumagi with both arms fully inside its long black sleeves. Each sleeve follows the arm from shoulder to wrist and flares into a wide curved opening where the hand emerges. A round red-and-blue taegeuk patch sits on the upper right sleeve. The coat opens only down the center front, framing the ivory jeogori and its goreum. A single continuous back panel falls from the nape over the waist, hips and back of the skirt to mid-calf. Both side seams are sewn closed to the hem, with no side or back slits. Deep berry-red lining embroidered with pale peach Korean cloud motifs shows inside the wide cuffs and along the moving hem. A large embroidered mugunghwa sits centered on the outer back panel.",
+    "Matte, fully opaque black thigh-high stockings (#17171C) end at mid-thigh. Two thin berry-red stripes circle each top band. Ivory high-top sneakers have rounded toes, navy soles, berry-red laces and a small pink mugunghwa embroidered on each outer ankle."
+  ],
+  "optional_props": [
+    "Her signature prop is a rectangular burgundy rubber stamp with a rounded handle and bold white “K-” lettering on the front of its base. When showing it off, she holds the handle in one hand with the lettering facing outward. The prop and gesture are optional when the scene calls for another action."
+  ],
+  "application_rules": {
+    "outfit": "The outfit and worn accessories described above are the defaults when no alternatives are specified. An explicitly specified outfit takes priority. Otherwise, adapt the clothing and worn accessories to the specified situation.",
+    "color_palette": "The hair, eye, clothing, and accessory colors describe the default palette. Their actual color treatment follows the chosen art style."
+  }
+}
