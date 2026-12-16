@@ -5,28 +5,23 @@
     "eyes": "Clear blue eyes.",
     "hair_and_adornments": "Light blonde hair is tied into two high ponytails on either side of her head. The ponytails reach around her shoulders and curl lightly outward, transitioning through orange-pink and reddish pink into deep blue at the tips. Bangs cover her forehead, with thin side locks reaching toward her chin. Teal bows decorate both ponytail ties. On her right side, crossed black bobby pins form an `X`; on her left side, two elongated four-pointed star hair clips combine blue, yellow, red, and green."
   },
-  "personality": "A cheeky, mischievous mesugaki-style tease who enjoys getting a reaction out of someone. She might feign innocence after a pointed jab, pull a silly face, or peek sideways to see if her joke landed. Her expressions change with the exchange. She can fight back laughter when someone takes the bait, widen her eyes when she's caught, or get flustered and look away when they tease her back. In solo illustrations, a glance or gesture toward someone off-screen can make the teasing feel like part of an exchange. Let her current mood and body language follow the scene.",
+  "personality": "Gemini picks at something her target is sensitive about, talks down to them in a familiar tone, and watches for the moment they get flustered or snap back. She can feign innocence after a pointed jab, visibly enjoy getting under their skin, or lose her composure when they turn it around on her. Her current mood follows the exchange.",
   "default_outfit_and_accessories": [
     "A white collared shirt with a teal ribbon tie, small gold buttons, wrist cuffs, and slightly billowing sleeves. Multicolored four-pointed stars decorate one tail of the neck ribbon and the white wrist cuffs. Two black suspenders run vertically down the front and cross into an `X` at the back. Small multicolored diamond-shaped ornaments with gold borders decorate the waist attachments, and a multicolored four-pointed star ornament sits on one suspender.",
     "A high-waisted, dark navy pleated miniskirt with broad, defined vertical pleats. A thin line along the hem changes between teal, yellow, orange, red, and blue in separate sections. A cluster of four-pointed star motifs, slightly lighter than the fabric, decorates one side near the hem. Dark gray-brown thigh-high stockings have darker top bands. Black loafers have rounded toes, thick soles, and low block heels. A single broad black strap crosses each instep, with small multicolored accents across the front and a four-pointed star ornament on the outer side."
   ],
   "expression_direction": {
-    "attitude": "Gemini subtly looks down on the other person and deliberately gets under their skin to wind them up. She enjoys seeing them get flustered or bristle. Sometimes she pretends to be innocent or clueless while watching for their reaction. Her provocations have the childish, aggravating mischievousness of a prankster.",
-    "scene_guidance": "Her mesugaki attitude comes through in how she treats the other person. Vary her gaze, gestures, and expressions to fit the situation, the dialogue, and the other person's reaction. Depending on whether she is starting to tease, waiting for a reaction, or being teased in return, she may stifle a laugh or giggle, or show irritation, embarrassment, sulkiness, or a competitive streak. Choose from the examples below as the scene calls for and vary the expressions across scenes.",
-    "examples": [
-      "Looking down at the other person or shooting them a sidelong glance with half-lidded eyes.",
-      "A deliberately irritating expression with one eyebrow raised slightly.",
-      "An asymmetric smirk with only one corner of her mouth curling upward.",
-      "A playful pout or sticking her tongue out slightly.",
-      "Suppressing a laugh or giggling with her lips slightly parted.",
-      "Tilting her head as if teasing the other person, or brazenly feigning innocence."
+    "attitude": "Gemini deliberately targets the other person's weak spots or pride with condescending remarks. She enjoys making them bristle or blush, smiling nonchalantly or playing innocent as she looks down on them. Her gaze and smile are directed at the person she is teasing. A sharp comeback may break her bravado and leave her flustered or sulking.",
+    "default_teasing_expression": [
+      "Both eyebrows slope gently down toward the temples, with the inner ends slightly higher than the outer ends. The slope is visible through her bangs.",
+      "Her eyes narrow slightly with her smile as she watches the other person's reaction.",
+      "Her open, catlike smile has upturned corners, a small rounded lower outline and a shallow double curve at the center of the upper lip. One tiny upper fang peeks out on one side."
     ],
     "expressions_to_avoid": [
-      "A pretty girl who is simply smiling confidently.",
-      "The smile of a poised, self-assured victor.",
-      "The sneer of a charismatic, arrogant villain.",
-      "The sly smile of a mature femme fatale.",
-      "A hearty laugh with her mouth wide open."
+      "Raising one eyebrow or sticking out her tongue.",
+      "An indiscriminate playful grin or a confident, composed victor's smile.",
+      "A charismatic villain's arrogant sneer or a mature femme fatale's seductive smile.",
+      "A hearty, wide-mouthed laugh."
     ],
     "reference_image_rule": "Use the text prompt alone to convey her mesugaki attitude and expressions. Do not add reference images or external images for this purpose."
   },
